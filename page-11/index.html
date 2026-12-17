@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صفحة 10 — الْأَسَدُ يَذْهَبُ إِلَى الْحَرْبِ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a href="../"><div class="book">الْأَسَدُ يَذْهَبُ إِلَى الْحَرْبِ</div></a><div class="badge">صفحة 10</div></header>
+<main>
+<button class="play" id="btn" type="button"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span>اِسْتَمِعْ</span></button>
+<audio id="aud" controls preload="auto" src="../audio/page-11.mp3"></audio>
+<p class="text">شَاهَدَ الْأَرْنَبُ وَالْحِمَارُ الْحَيَوَانَاتِ مُنْصَرِفَةً إِلَى الِاسْتِعْدَادِ لِلْمُشَارَكَةِ فِي الْحَرْبِ، فَحَزَّ فِي نَفْسَيْهِمَا أَنْ لَا يَكُونَ لَهُمَا دَوْرٌ فِي الدِّفَاعِ عَنِ الْغَابَةِ، فَتَوَجَّهَا إِلَى الْوُزَرَاءِ الثَّلَاثَةِ وَطَلَبُوا مِنْهُمْ أَنْ يُكَلِّفُوهُمَا بِمُهِمَّةٍ كَبَقِيَّةِ الْحَيَوَانَاتِ.
+سَخِرَ مُسَاعِدُو مَلِكِ الْغَابِ مِنْهُمَا، ثُمَّ قَالُوا: أَيُّهَا الْحِمَارُ، عَنْ أَيِّ دَوْرٍ تَتَحَدَّثُ؟ كَيْفَ نُكَلِّفُكَ بِمُهِمَّةٍ وَلَمْ يُعْرَفْ عَنْكَ سِوَى الْغَبَاءُ وَالْحُمْقُ؟ أَلَا تَخْجَلُ مِنْ هَذَا الطَّلَبِ؟</p>
+</main>
+<nav><a href="../page-10/">→ السابقة</a><a href="../">كل الصفحات</a><a href="../page-12/">التالية ←</a></nav>
+<script>
+const a=document.getElementById('aud'),b=document.getElementById('btn');
+const P='<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',S='<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+function sync(){b.innerHTML=(a.paused?P+'<span>اِسْتَمِعْ</span>':S+'<span>إِيقَاف</span>');}
+b.onclick=()=>{a.paused?a.play():a.pause();};
+a.onplay=a.onpause=a.onended=sync;
+</script>
+</body></html>
